@@ -19,6 +19,26 @@ TaskMeter is a high-end, decentralized bounty platform built on Stellar Soroban.
 |-----------|------------------|
 | ![Mobile Feed](./screenshots/CleanShot%202026-04-28%20at%2009.37.16@2x.png) | ![Dashboard](./screenshots/CleanShot%202026-04-28%20at%2009.37.39@2x.png) |
 
+## 🧪 Testing
+
+### Smart Contract Tests
+The core logic is verified using the Soroban SDK's testing framework. Tests cover initialization, bounty creation lifecycle, and secure fund release.
+
+1. **Navigate to contracts directory**:
+   ```bash
+   cd contracts
+   ```
+2. **Run tests**:
+   ```bash
+   stellar contract test
+   ```
+   This command will build the contracts and run all tests defined in `test.rs` files within the `bounty_board`, `escrow`, and `bounty_token` packages.
+
+### Frontend Quality Assurance
+The frontend is built with Next.js and utilizes TypeScript for type-safety across all components.
+- **Type Checking**: Run `npm run build` or `npx tsc` in the `frontend` directory to verify type integrity.
+- **Visual Verification**: Interactive components like the `BountyModal` and `SubmissionModal` include Framer Motion animations that can be verified by running the development server.
+
 
 ## 🏗️ Technical Architecture
 The platform consists of three core Soroban contracts and a synchronized metadata layer:
